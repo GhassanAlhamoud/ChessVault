@@ -57,7 +57,7 @@ ChessVault is built with modern web technologies:
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/chessvault.git
+   git clone https://github.com/GhassanAlhamoud/ChessVault.git
    cd chessvault
    ```
 
@@ -251,7 +251,7 @@ ChessVault is open source and welcomes contributions! Here's how you can help:
 
 ```bash
 # Fork and clone the repository
-git clone https://github.com/yourusername/chessvault.git
+git clone https://github.com/GhassanAlhamoud/ChessVault.git
 cd chessvault
 
 # Install dependencies
@@ -286,7 +286,7 @@ ChessVault is built on the shoulders of giants:
 
 If you encounter issues or have questions:
 
-1. Check the [Issues](https://github.com/yourusername/chessvault/issues) page
+1. Check the [Issues](https://github.com/GhassanAlhamoud/ChessVault/issues) page
 2. Read the documentation thoroughly
 3. Open a new issue with detailed information
 4. Join the discussions for general questions
